@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  myfirst-api-server:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-04-23T11:23:47.230888+09:00"
+    description: A simple Helm chart for learning (Kubernetes API server deployment)
+    digest: ebc073c982e05c118b96d2b2abc4b7f5d39997289483a836ac8e1abfc810fedb
+    name: myfirst-api-server
+    type: application
+    urls:
+    - https://hyobin96.github.io/mycharts/myfirst-api-server-0.0.1.tgz
+    version: 0.0.1
+generated: "2026-04-23T11:23:47.230588+09:00"
